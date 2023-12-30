@@ -16,6 +16,9 @@ where `sshfs_ID` was the number identifier displayed by the `ps` command in the 
 
 Then, a lazy unmount process may help you cope with the sudden killed session. 
 
+sudo umount -l folder
+
+
 tags: XXX_copy_error_prompts_from_session
 
 ./test_remove/ $ ls
@@ -24,3 +27,4 @@ ls: cannot open directory '.': Transport endpoint is not connected
 
 
 find: folder’: Transport endpoint is not connected
+
